@@ -1,0 +1,17 @@
+--- Validation Summary ---
+Total issues: 2369
+By severity:
+  ERROR: 877
+  WARNING: 1377
+  HINT: 10
+  INFO: 105
+By validator:
+  nwbinspector: 1377
+  pynwb: 864
+  dandi: 106
+  bids-validator-deno: 22
+By standard:
+  N/A: 1377
+  NWB: 864
+  DANDI-LAYOUT: 106
+  BIDS: 22
